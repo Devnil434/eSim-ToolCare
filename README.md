@@ -52,6 +52,14 @@ eSim is designed for electronics engineers, students, educators, and hobbyists w
 
 ---
 
+## Demo Video
+
+Watch the eSim ToolCare demonstration:
+
+https://www.loom.com/share/ca2c00e483f64dedaec2c4e72281fcac
+
+---
+
 ## ✨ Features
 
 | Category | Feature | Description |
